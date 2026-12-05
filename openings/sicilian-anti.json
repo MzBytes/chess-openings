@@ -1,0 +1,381 @@
+{
+  "id": "sicilian-anti",
+  "name": "Sicilian Defence: Anti-Sicilians",
+  "eco": "B20–B26",
+  "side": "black",
+  "summary": "White's ways of avoiding the Open Sicilian. These answers work whichever Sicilian you play.",
+  "lines": [
+    {
+      "id": "closed",
+      "name": "Closed Sicilian",
+      "summary": "White keeps the centre closed with Nc3, g3 and Bg2 and prepares f4 for a slow kingside attack. Black mirrors with ...g6 and ...Bg7 and plays on the queenside.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Closed Sicilian: White prepares g3, Bg2 and f4."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and controls d4."
+        },
+        {
+          "san": "g3",
+          "note": "White prepares Bg2."
+        },
+        {
+          "san": "g6",
+          "note": "Black fianchettoes too, fighting for the long diagonal."
+        },
+        {
+          "san": "Bg2",
+          "note": "The bishop eyes the long diagonal."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop pressures b2 and controls d4."
+        },
+        {
+          "san": "d3",
+          "note": "White keeps the centre solid."
+        },
+        {
+          "san": "d6",
+          "note": "Black does the same."
+        },
+        {
+          "san": "f4",
+          "note": "White prepares f5 for a kingside attack."
+        },
+        {
+          "san": "e6",
+          "note": "Black takes f5 away and prepares ...Nge7."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Nge7",
+          "note": "The knight supports ...d5 and ...f5 ideas."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Be3",
+          "note": "White eyes c5 and d4."
+        },
+        {
+          "san": "Nd4",
+          "note": "Black occupies the outpost on d4."
+        }
+      ],
+      "middlegame": {
+        "overview": "A slow strategic game. White attacks on the kingside; Black plays on the queenside with ...b5–b4.",
+        "plans": [
+          "Push ...Rb8, ...b5 and ...b4.",
+          "Keep the d4-knight strong.",
+          "Answer f5 with ...exf5 or ...gxf5 as needed."
+        ],
+        "opponentPlans": [
+          "f5 and Qe1–h4 attack.",
+          "Trade the d4-knight with Nxd4 or Ne2."
+        ],
+        "pitfalls": [
+          "Don't neglect the kingside defence.",
+          "Watch f5 breaks."
+        ]
+      }
+    },
+    {
+      "id": "alapin",
+      "name": "Alapin Variation",
+      "summary": "White plays c3 to build a centre with d4. Black attacks e4 with ...Nf6 and gets active piece play.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "c3",
+          "note": "The Alapin: White prepares d4 so that cxd4 can be met by cxd4."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black attacks e4 at once."
+        },
+        {
+          "san": "e5",
+          "note": "White gains space and kicks the knight."
+        },
+        {
+          "san": "Nd5",
+          "note": "The knight sits in the centre."
+        },
+        {
+          "san": "d4",
+          "note": "White builds the centre."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black trades."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and pressures e5 and d4."
+        },
+        {
+          "san": "cxd4",
+          "note": "White recaptures, keeping a pawn centre."
+        },
+        {
+          "san": "d6",
+          "note": "Black challenges e5."
+        },
+        {
+          "san": "Bc4",
+          "note": "White hits the d5-knight."
+        },
+        {
+          "san": "Nb6",
+          "note": "The knight retreats with tempo on the bishop."
+        },
+        {
+          "san": "Bb5",
+          "note": "White pins the c6-knight."
+        },
+        {
+          "san": "dxe5",
+          "note": "Black takes."
+        },
+        {
+          "san": "Nxe5",
+          "note": "White recaptures."
+        },
+        {
+          "san": "Bd7",
+          "note": "Black breaks the pin."
+        }
+      ],
+      "middlegame": {
+        "overview": "White gets an isolated d-pawn in many lines; Black has active pieces and good control of d5.",
+        "plans": [
+          "Blockade d5.",
+          "Trade pieces; the isolated pawn gets weaker.",
+          "Develop quickly with ...e6 and ...Be7."
+        ],
+        "opponentPlans": [
+          "Attack with Qf3 or Qh5 and Bd3.",
+          "Use the d4-d5 break."
+        ],
+        "pitfalls": [
+          "Watch Bxf7+ tricks.",
+          "Don't allow d5 for free."
+        ]
+      }
+    },
+    {
+      "id": "grand-prix",
+      "name": "Grand Prix Attack",
+      "summary": "White plays f4 early for a fast kingside attack. Black fianchettoes, plays ...e6 and a quick ...b5 to counter on the queenside.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "f4",
+          "note": "The Grand Prix Attack: White prepares Nf3, Bc4 or Bb5 and f5."
+        },
+        {
+          "san": "g6",
+          "note": "Black fianchettoes."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop controls the long diagonal."
+        },
+        {
+          "san": "Bc4",
+          "note": "The bishop eyes f7."
+        },
+        {
+          "san": "e6",
+          "note": "Black blunts the bishop."
+        },
+        {
+          "san": "f5",
+          "note": "White's thematic pawn sacrifice to open lines."
+        },
+        {
+          "san": "Nge7",
+          "note": "Black develops and supports ...d5."
+        },
+        {
+          "san": "fxe6",
+          "note": "White opens the f-file."
+        },
+        {
+          "san": "dxe6",
+          "note": "Black recaptures, opening the d-file."
+        },
+        {
+          "san": "d3",
+          "note": "White solidifies."
+        },
+        {
+          "san": "b5",
+          "note": "Black gains space with tempo on the bishop."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has open lines towards Black's king; Black has central control and queenside space.",
+        "plans": [
+          "Castle kingside and keep the g7-bishop strong.",
+          "Push ...b4 to kick the c3-knight.",
+          "Use ...Nd4 to trade White's attackers."
+        ],
+        "opponentPlans": [
+          "Qe1–h4 and Bh6 attack.",
+          "Use the half-open f-file."
+        ],
+        "pitfalls": [
+          "Don't open the f-file further.",
+          "Watch Ng5 and Bh6 tricks."
+        ]
+      }
+    },
+    {
+      "id": "smith-morra",
+      "name": "Smith–Morra Gambit",
+      "summary": "White gives a pawn for development. Black accepts, develops sensibly and gives the pawn back with ...e5 at the right moment.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "d4",
+          "note": "White offers a gambit."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black accepts."
+        },
+        {
+          "san": "c3",
+          "note": "The Smith–Morra: White offers a second pawn for quick development."
+        },
+        {
+          "san": "dxc3",
+          "note": "Black takes."
+        },
+        {
+          "san": "Nxc3",
+          "note": "White develops with tempo."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "d6",
+          "note": "Black controls e5."
+        },
+        {
+          "san": "Bc4",
+          "note": "The bishop eyes f7."
+        },
+        {
+          "san": "e6",
+          "note": "Black blunts the bishop."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Qe2",
+          "note": "White prepares Rd1."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops."
+        },
+        {
+          "san": "Rd1",
+          "note": "White pressures d6."
+        },
+        {
+          "san": "e5",
+          "note": "Black blocks the centre and gets ready to castle."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has an extra pawn and a solid position; White has open lines and active pieces.",
+        "plans": [
+          "Castle and finish development.",
+          "Use ...Be6 to trade White's c4-bishop.",
+          "Keep the extra pawn when it's safe."
+        ],
+        "opponentPlans": [
+          "Pressure d6 with Rd1 and Be3.",
+          "Use Nd5 tricks."
+        ],
+        "pitfalls": [
+          "Don't be greedy: return material if needed.",
+          "Watch Nd5 and Bb5 pins."
+        ]
+      }
+    }
+  ]
+}

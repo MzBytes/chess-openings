@@ -1,0 +1,12 @@
+{
+  "name": "chess-openings",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python -m http.server 8000"
+  },
+  "devDependencies": {
+    "chess.js": "1.4.0"
+  }
+}

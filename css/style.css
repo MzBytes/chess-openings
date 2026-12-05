@@ -1,0 +1,132 @@
+:root {
+  --bg: #f4f1ea;
+  --card: #ffffff;
+  --text: #22201c;
+  --muted: #6b665c;
+  --accent: #2f6f4f;
+  --border: #ddd6c8;
+  --current: #e3efe6;
+  --error-bg: #fde8e8;
+  --error-text: #8a1c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1a18;
+    --card: #262420;
+    --text: #ece8df;
+    --muted: #a8a194;
+    --accent: #7cc49b;
+    --border: #3a372f;
+    --current: #2f3d33;
+    --error-bg: #4a1f1f;
+    --error-text: #ffc9c9;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+h1 { font-size: 1.4rem; margin: 0 auto 0 0; }
+h2 { font-size: 1.15rem; margin: 0 0 .4rem; }
+h3 { font-size: 1rem; margin: 0 0 .4rem; }
+
+.top {
+  display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+  max-width: 1100px; margin: 0 auto 16px;
+}
+.top label { display: flex; gap: 8px; align-items: center; color: var(--muted); max-width: 100%; min-width: 0; }
+.top label select { min-width: 0; max-width: 100%; text-overflow: ellipsis; }
+select, button {
+  font: inherit; color: var(--text); background: var(--card);
+  border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px;
+}
+button { cursor: pointer; min-width: 44px; }
+button:disabled { opacity: .4; cursor: default; }
+.side-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.side-btn {
+  display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 0;
+  padding: 7px 14px; background: var(--card); color: var(--muted); font-weight: 600;
+}
+.side-btn + .side-btn { border-left: 1px solid var(--border); }
+.side-btn[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.side-icon { width: 14px; height: 14px; border-radius: 50%; border: 1px solid #555; }
+.side-icon.white { background: #fff; }
+.side-icon.black { background: #222; }
+.badge { font-size: .85rem; padding: 3px 10px; border-radius: 99px; border: 1px solid var(--border); }
+
+.error {
+  max-width: 1100px; margin: 0 auto 16px; padding: 10px 14px; border-radius: 8px;
+  background: var(--error-bg); color: var(--error-text); white-space: pre-line;
+}
+
+.layout {
+  display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+  gap: 20px; max-width: 1100px; margin: 0 auto;
+}
+@media (max-width: 800px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+.board { width: 100%; max-width: 560px; aspect-ratio: 1; }
+
+/* Board coordinates: chessground's defaults use fixed pixel offsets that drift onto the
+   wrong squares on small boards. Lay them out in exact 1/8 slices of the board instead:
+   ranks in the top-left corner of the edge column, files in the bottom-right of the edge row. */
+#board { container-type: inline-size; }
+#board coords {
+  position: absolute; display: flex; pointer-events: none; user-select: none; z-index: 3;
+  font-size: max(10px, 2.6cqw); font-weight: 700; line-height: 1;
+  text-transform: none; opacity: 1;
+}
+#board coords coord {
+  flex: 1 1 0; display: flex; transform: none; text-shadow: none;
+  color: var(--coord-on-light) !important; /* default: label sits on a light square */
+}
+#board { --sq-light: #f0d9b5; --sq-dark: #b58863; --coord-on-light: var(--sq-dark); --coord-on-dark: var(--sq-light); }
+/* Solid two-colour board (the theme's default darkens with a grey overlay, which made labels muddy).
+   Each 2x2 tile: top-left light, top-right dark, bottom-left dark, bottom-right light. */
+#board cg-board {
+  background: repeating-conic-gradient(var(--sq-dark) 0 25%, var(--sq-light) 0 50%) 0 0 / 25% 25%;
+}
+/* Each label takes the colour of the opposite square (children are ordered 1..8 and a..h).
+   White at bottom: a1 is dark, so odd ranks and files a/c/e/g sit on dark squares.
+   Black at bottom: h1 / a8 are light, so the pattern flips. */
+#board coords.ranks:not(.black) coord:nth-child(odd),
+#board coords.files:not(.black) coord:nth-child(odd),
+#board coords.ranks.black coord:nth-child(even),
+#board coords.files.black coord:nth-child(even) { color: var(--coord-on-dark) !important; }
+#board coords.ranks { top: 0; left: 0; width: 100%; height: 100%; flex-direction: column-reverse; }
+#board coords.ranks.black { flex-direction: column; }
+#board coords.ranks coord { align-items: flex-start; justify-content: flex-start; padding: 0.5cqw 0 0 0.6cqw; }
+#board coords.files { left: 0; bottom: 0; top: auto; width: 100%; height: 100%; flex-direction: row; }
+#board coords.files.black { flex-direction: row-reverse; }
+#board coords.files coord { align-items: flex-end; justify-content: flex-end; padding: 0 0.6cqw 0.4cqw 0; }
+.controls { display: flex; gap: 8px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+.toggle { margin-left: auto; display: flex; gap: 6px; align-items: center; color: var(--muted); }
+.status { min-height: 1.5em; margin: 8px 0 0; color: var(--accent); font-weight: 600; }
+.status.wrong { color: var(--error-text); }
+
+.side-col { display: flex; flex-direction: column; gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.card p { margin: 0 0 .5rem; }
+#note-text { font-size: 1.05rem; }
+
+.move-list {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 4px;
+  position: relative; max-height: 220px; overflow-y: auto;
+}
+.move-list button { width: 100%; text-align: left; padding: 3px 8px; border-color: transparent; background: none; }
+.move-list button.current { background: var(--current); border-color: var(--accent); }
+.move-list button.future { color: var(--muted); }
+
+.middlegame { max-width: 1100px; margin: 20px auto 0; }
+.mg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.mg-grid ul { margin: 0; padding-left: 1.2em; }
+.mg-grid li { margin-bottom: .4rem; }
+details summary { cursor: pointer; color: var(--muted); }

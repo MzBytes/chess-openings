@@ -1,0 +1,501 @@
+{
+  "id": "sicilian-sveshnikov",
+  "name": "Sicilian Defence: Sveshnikov",
+  "eco": "B33",
+  "side": "black",
+  "summary": "With ...e5 Black gains central space and very active pieces in return for a hole on d5 and a backward d-pawn. It is dynamic and forcing, and Black often gets the bishop pair or a strong kingside pawn mass.",
+  "lines": [
+    {
+      "id": "rossolimo",
+      "name": "Rossolimo Variation",
+      "summary": "White avoids the Open Sicilian with Bb5, often giving up the bishop to double Black's pawns. Black fianchettoes and gets the bishop pair.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares d4 to open the position."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and fights for d4."
+        },
+        {
+          "san": "Bb5",
+          "note": "The Rossolimo: White pins the knight and may trade it to damage Black's pawns."
+        },
+        {
+          "san": "g6",
+          "note": "Black prepares ...Bg7, strengthening control of d4 and e5."
+        },
+        {
+          "san": "Bxc6",
+          "note": "White gives up the bishop pair to double Black's c-pawns."
+        },
+        {
+          "san": "dxc6",
+          "note": "Black recaptures towards the d-file, opening lines for the queen and bishop. The doubled pawns are solid."
+        },
+        {
+          "san": "d3",
+          "note": "White keeps the centre closed so Black's bishops have less scope."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop takes the long diagonal."
+        },
+        {
+          "san": "h3",
+          "note": "White prevents ...Bg4 pinning the knight."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Be3",
+          "note": "White eyes c5 and prepares Qd2 and Bh6."
+        },
+        {
+          "san": "b6",
+          "note": "Black defends c5."
+        },
+        {
+          "san": "Qd2",
+          "note": "White connects the rooks and eyes h6."
+        },
+        {
+          "san": "e5",
+          "note": "Black fixes the centre and limits White's knights."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has the bishop pair and solid doubled pawns; White has a compact structure and plans Bh6 or a kingside attack.",
+        "plans": [
+          "Play ...Nd7–f8–e6 or ...Nh5 and ...f5 to use your kingside majority.",
+          "Keep the bishops and open the position over time.",
+          "Use the d-file with ...Qe7 and ...Rd8."
+        ],
+        "opponentPlans": [
+          "Bh6 to trade the g7-bishop.",
+          "Nh2 and f4 to open the kingside."
+        ],
+        "pitfalls": [
+          "Don't let White play Bh6 and Qh6 against your king without a plan.",
+          "Avoid opening the centre too early, when your bishops aren't ready."
+        ]
+      }
+    },
+    {
+      "id": "main-nd5",
+      "name": "Main Line",
+      "summary": "The heart of the Sveshnikov. White plays Bg5, Na3 and Nd5 to occupy d5; Black gets the bishop pair and active play with ...Bg5 and ...a5.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares d4 to open the position."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and fights for d4."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre to get quick development and attacking chances."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes. Black now has two central pawns (d and e) against White's one, which is good for the long run."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White recaptures with a centralised knight. White leads in development; Black has the better pawn structure."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops with an attack on e4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White defends e4 with a developing move."
+        },
+        {
+          "san": "e5",
+          "note": "The Sveshnikov: Black hits the d4-knight and grabs central space. It leaves a hole on d5 and a backward d-pawn, but Black gets very active pieces."
+        },
+        {
+          "san": "Ndb5",
+          "note": "The best square: the knight eyes d6 and c7 and is not passive like on b3 or f3."
+        },
+        {
+          "san": "d6",
+          "note": "Black stops Nd6+ and opens the c8-bishop."
+        },
+        {
+          "san": "Bg5",
+          "note": "White pins the f6-knight to win control of d5."
+        },
+        {
+          "san": "a6",
+          "note": "Black kicks the b5-knight."
+        },
+        {
+          "san": "Na3",
+          "note": "The knight retreats to the side; it will come back via c2 or c4."
+        },
+        {
+          "san": "b5",
+          "note": "Black takes c4 away from the a3-knight and gains queenside space."
+        },
+        {
+          "san": "Nd5",
+          "note": "White occupies d5 at once."
+        },
+        {
+          "san": "Be7",
+          "note": "Black unpins and offers the bishop trade."
+        },
+        {
+          "san": "Bxf6",
+          "note": "White removes a defender of d5."
+        },
+        {
+          "san": "Bxf6",
+          "note": "Black recaptures and gets the bishop pair."
+        },
+        {
+          "san": "c3",
+          "note": "White prepares Nc2 to bring the a3-knight back into play."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Nc2",
+          "note": "The knight heads to e3 or b4."
+        },
+        {
+          "san": "Bg5",
+          "note": "The bishop goes to its best square, controlling e3 and the c1–h6 diagonal."
+        },
+        {
+          "san": "a4",
+          "note": "White attacks Black's queenside pawns."
+        },
+        {
+          "san": "bxa4",
+          "note": "Black takes."
+        },
+        {
+          "san": "Rxa4",
+          "note": "White recaptures with the rook."
+        },
+        {
+          "san": "a5",
+          "note": "Black secures b4 and the a-pawn, and prepares ...Bd7 or ...Rb8."
+        }
+      ],
+      "middlegame": {
+        "overview": "White controls d5; Black has the bishop pair, active pieces and kingside play with ...f5.",
+        "plans": [
+          "Play ...f5 to open the f-file and challenge e4.",
+          "Use ...Ne7 to trade White's d5-knight.",
+          "Keep the bishop pair: the dark-squared bishop on g5 is strong."
+        ],
+        "opponentPlans": [
+          "Bc4 and Nce3 to reinforce d5.",
+          "Use the queenside majority and b4 ideas."
+        ],
+        "pitfalls": [
+          "Don't let White get two knights on d5 and e3 with no counterplay.",
+          "Watch b4 tricks against the a5-pawn and c6."
+        ]
+      }
+    },
+    {
+      "id": "bxf6",
+      "name": "Exchange on f6 Line",
+      "summary": "White gives up the bishop at once to double Black's f-pawns. Black gets a big centre and the bishop pair, and attacks with ...f5.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares d4 to open the position."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and fights for d4."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre to get quick development and attacking chances."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes. Black now has two central pawns (d and e) against White's one, which is good for the long run."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White recaptures with a centralised knight. White leads in development; Black has the better pawn structure."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops with an attack on e4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White defends e4 with a developing move."
+        },
+        {
+          "san": "e5",
+          "note": "The Sveshnikov: Black hits the d4-knight and grabs central space. It leaves a hole on d5 and a backward d-pawn, but Black gets very active pieces."
+        },
+        {
+          "san": "Ndb5",
+          "note": "The best square: the knight eyes d6 and c7 and is not passive like on b3 or f3."
+        },
+        {
+          "san": "d6",
+          "note": "Black stops Nd6+ and opens the c8-bishop."
+        },
+        {
+          "san": "Bg5",
+          "note": "White pins the f6-knight to win control of d5."
+        },
+        {
+          "san": "a6",
+          "note": "Black kicks the b5-knight."
+        },
+        {
+          "san": "Na3",
+          "note": "The knight retreats."
+        },
+        {
+          "san": "b5",
+          "note": "Black takes c4 away from the a3-knight."
+        },
+        {
+          "san": "Bxf6",
+          "note": "White doubles Black's f-pawns straight away."
+        },
+        {
+          "san": "gxf6",
+          "note": "Black recaptures with the g-pawn. The structure looks ugly, but Black gets the bishop pair and the f-pawn can go to f5."
+        },
+        {
+          "san": "Nd5",
+          "note": "White occupies d5."
+        },
+        {
+          "san": "f5",
+          "note": "Black strikes at e4 to open the position for the bishops."
+        },
+        {
+          "san": "Bd3",
+          "note": "White supports e4."
+        },
+        {
+          "san": "Be6",
+          "note": "Black controls d5."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Bxd5",
+          "note": "Black removes the strong knight."
+        },
+        {
+          "san": "exd5",
+          "note": "White recaptures; Black's knight is attacked."
+        },
+        {
+          "san": "Ne7",
+          "note": "The knight retreats but will come back via g6."
+        },
+        {
+          "san": "c3",
+          "note": "White prepares to bring the a3-knight back via c2."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop goes to its best diagonal."
+        },
+        {
+          "san": "Qh5",
+          "note": "White eyes f5 and h7."
+        },
+        {
+          "san": "e4",
+          "note": "Black gains space and kicks the bishop."
+        },
+        {
+          "san": "Bc2",
+          "note": "The bishop retreats."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles. Black has a strong centre and the more active pieces."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has a strong pawn centre (e4/f5), the bishop pair and kingside chances; White has the d5-pawn and queenside play.",
+        "plans": [
+          "Push ...f4 and ...Ng6 to attack White's king.",
+          "Keep e4 protected; it's your best pawn.",
+          "Use the long diagonal for the g7-bishop."
+        ],
+        "opponentPlans": [
+          "Attack Black's king on the g-file with Qh5 and Kh1–Rg1 ideas.",
+          "Use the queenside majority with a4 and b4."
+        ],
+        "pitfalls": [
+          "Watch Qxf5 and Bxe4 tactics against loose pawns.",
+          "Don't leave your king exposed on the open g-file."
+        ]
+      }
+    },
+    {
+      "id": "early-nd5",
+      "name": "Early Knight d5 Line",
+      "summary": "White plays Nd5 before Bg5. Black trades knights, retreats the c6-knight and plays ...f5, getting a good game.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and frees the queen and the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian. Black fights for d4 from the side instead of copying White with ...e5. It creates an unbalanced position where Black gets a central pawn majority after ...cxd4."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares d4 to open the position."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and fights for d4."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre to get quick development and attacking chances."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes. Black now has two central pawns (d and e) against White's one, which is good for the long run."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White recaptures with a centralised knight. White leads in development; Black has the better pawn structure."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops with an attack on e4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White defends e4 with a developing move."
+        },
+        {
+          "san": "e5",
+          "note": "The Sveshnikov: Black hits the d4-knight and grabs central space. It leaves a hole on d5 and a backward d-pawn, but Black gets very active pieces."
+        },
+        {
+          "san": "Ndb5",
+          "note": "The best square: the knight eyes d6 and c7 and is not passive like on b3 or f3."
+        },
+        {
+          "san": "d6",
+          "note": "Black stops Nd6+ and opens the c8-bishop."
+        },
+        {
+          "san": "Nd5",
+          "note": "White occupies d5 at once and trades a pair of knights."
+        },
+        {
+          "san": "Nxd5",
+          "note": "Black trades."
+        },
+        {
+          "san": "exd5",
+          "note": "White recaptures with tempo on the c6-knight."
+        },
+        {
+          "san": "Nb8",
+          "note": "The knight retreats; it will come back via d7."
+        },
+        {
+          "san": "c4",
+          "note": "White supports d5 and gains space."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "note": "White develops."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "f5",
+          "note": "Black's thematic break: kingside space and the f-file."
+        }
+      ],
+      "middlegame": {
+        "overview": "A King's Indian-like structure: White plays on the queenside; Black attacks on the kingside with ...f5–f4.",
+        "plans": [
+          "Push ...f4 and ...g5 and bring pieces to the kingside.",
+          "Bring the b8-knight via d7 to f6.",
+          "Keep the e5-pawn solid."
+        ],
+        "opponentPlans": [
+          "Play c5 to open the queenside.",
+          "Use the b5-knight with Nc3 and a4."
+        ],
+        "pitfalls": [
+          "Don't let White's c5 break open the c-file without counterplay.",
+          "Don't open the f-file before your pieces are ready."
+        ]
+      }
+    }
+  ]
+}

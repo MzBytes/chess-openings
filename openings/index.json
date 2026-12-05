@@ -1,0 +1,62 @@
+[
+  {
+    "id": "caro-kann",
+    "name": "Caro-Kann Defence",
+    "side": "black",
+    "eco": "B10–B19"
+  },
+  {
+    "id": "scotch",
+    "name": "Scotch Game",
+    "side": "white",
+    "eco": "C44–C45"
+  },
+  {
+    "id": "london",
+    "name": "London System",
+    "side": "white",
+    "eco": "D02, A46–A48"
+  },
+  {
+    "id": "jobava-london",
+    "name": "Jobava London",
+    "side": "white",
+    "eco": "D00"
+  },
+  {
+    "id": "sicilian-najdorf",
+    "name": "Sicilian Defence: Najdorf",
+    "side": "black",
+    "eco": "B90–B99"
+  },
+  {
+    "id": "sicilian-dragon",
+    "name": "Sicilian Defence: Dragon",
+    "side": "black",
+    "eco": "B70–B79"
+  },
+  {
+    "id": "sicilian-sveshnikov",
+    "name": "Sicilian Defence: Sveshnikov",
+    "side": "black",
+    "eco": "B33"
+  },
+  {
+    "id": "sicilian-taimanov-kan",
+    "name": "Sicilian Defence: Taimanov / Kan",
+    "side": "black",
+    "eco": "B40–B49"
+  },
+  {
+    "id": "sicilian-hyper-accelerated",
+    "name": "Sicilian Defence: Hyper-Accelerated Dragon",
+    "side": "black",
+    "eco": "B27"
+  },
+  {
+    "id": "sicilian-anti",
+    "name": "Sicilian Defence: Anti-Sicilians",
+    "side": "black",
+    "eco": "B20–B26"
+  }
+]

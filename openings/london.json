@@ -1,0 +1,595 @@
+{
+  "id": "london",
+  "name": "London System",
+  "eco": "D02, A46–A48",
+  "side": "white",
+  "summary": "A solid system for White: Bf4, e3, c3, Nd2, Ngf3 and Bd3, played against almost anything Black does. It's easy to learn and gives a safe position with clear attacking plans, like Ne5 and f4 or a kingside push.",
+  "lines": [
+    {
+      "id": "classical",
+      "name": "Classical Setup",
+      "summary": "Black plays ...e6 and ...Bd6 to challenge the London bishop. White keeps it with Bg3, builds the set-up and goes for Ne5 and f4.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and controls e4."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the London triangle (c3, d4, e3) and frees the f1-bishop."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop, planning ...Bd6."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black challenges the London bishop."
+        },
+        {
+          "san": "Bg3",
+          "note": "White keeps the bishop; if Black takes on g3, hxg3 opens the h-file for White's rook."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Nbd2",
+          "note": "White develops, keeping c3 for the pawn."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "c3",
+          "note": "White completes the triangle."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bd3",
+          "note": "The bishop aims at h7."
+        },
+        {
+          "san": "b6",
+          "note": "Black prepares ...Bb7."
+        },
+        {
+          "san": "Ne5",
+          "note": "The knight lands on its ideal square."
+        },
+        {
+          "san": "Bb7",
+          "note": "Black develops."
+        },
+        {
+          "san": "f4",
+          "note": "White supports e5 with a Stonewall-like set-up and prepares a kingside attack."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has a strong e5-knight and kingside chances; Black has queenside play with ...c4 and ...b5.",
+        "plans": [
+          "Attack with Qf3, g4 and Rf3–h3.",
+          "Keep the e5-knight strong.",
+          "Castle kingside, or long if Black castles kingside early and you want to storm."
+        ],
+        "opponentPlans": [
+          "...c4 and ...b5–b4 on the queenside.",
+          "...Nd7 to trade the e5-knight."
+        ],
+        "pitfalls": [
+          "Watch ...cxd4 exd4 opening the e-file.",
+          "Don't leave e3 weak after f4."
+        ]
+      }
+    },
+    {
+      "id": "queen-b6",
+      "name": "Queen b6 Attack",
+      "summary": "Black plays ...c5 and ...Qb6 to hit b2. White defends with Qb3 and plays solidly; the queen trade or retreat leaves White comfortable.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and controls e4."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the London triangle (c3, d4, e3) and frees the f1-bishop."
+        },
+        {
+          "san": "c5",
+          "note": "The most popular reply: Black attacks d4."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and adds pressure on d4."
+        },
+        {
+          "san": "Nd2",
+          "note": "White develops, keeping f3 for the other knight."
+        },
+        {
+          "san": "Qb6",
+          "note": "Black attacks b2."
+        },
+        {
+          "san": "Qb3",
+          "note": "White defends b2 and offers a queen trade."
+        },
+        {
+          "san": "c4",
+          "note": "Black gains space with tempo on the queen."
+        },
+        {
+          "san": "Qc2",
+          "note": "The queen retreats."
+        },
+        {
+          "san": "Bf5",
+          "note": "Black develops with tempo."
+        },
+        {
+          "san": "Qc1",
+          "note": "The queen retreats again; it defends b2 and keeps the position solid."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "note": "White develops; the bishop avoids the f5-bishop trade."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has queenside space; White plans e4 or b3 to break the bind.",
+        "plans": [
+          "Play b3 to break the c4-pawn chain.",
+          "Prepare e4 with Nh4 and Bxf5.",
+          "Castle kingside."
+        ],
+        "opponentPlans": [
+          "...b5–b4 queenside expansion.",
+          "...Nh5 to trade the f4-bishop."
+        ],
+        "pitfalls": [
+          "Don't leave b2 undefended.",
+          "Watch ...Nb4 tricks against c2."
+        ]
+      }
+    },
+    {
+      "id": "kings-indian",
+      "name": "King's Indian Setup",
+      "summary": "Black fianchettoes with ...g6 and ...Bg7. White keeps the London set-up, plays h3 to keep the bishop, and castles.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and controls e4."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "g6",
+          "note": "Black prepares the King's Indian fianchetto."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop eyes the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Be2",
+          "note": "A modest, safe square for the bishop."
+        },
+        {
+          "san": "d6",
+          "note": "Black prepares ...e5 or ...c5."
+        },
+        {
+          "san": "h3",
+          "note": "White gives the f4-bishop a retreat on h2."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "b6",
+          "note": "Black prepares ...Bb7."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Bb7",
+          "note": "The bishop eyes the long diagonal."
+        },
+        {
+          "san": "Nbd2",
+          "note": "White develops."
+        },
+        {
+          "san": "Nbd7",
+          "note": "Black develops."
+        },
+        {
+          "san": "a4",
+          "note": "White gains queenside space."
+        }
+      ],
+      "middlegame": {
+        "overview": "A calm, flexible position. White is solid; Black wants ...e5.",
+        "plans": [
+          "Stop ...e5 with Qc2 and Bh2.",
+          "Play a4–a5 on the queenside.",
+          "Consider e4 when ready."
+        ],
+        "opponentPlans": [
+          "...e5 or ...c4 breaks.",
+          "...Nh5 to trade the bishop."
+        ],
+        "pitfalls": [
+          "Watch ...e5 hitting the bishop.",
+          "Keep h2 ready for the bishop."
+        ]
+      }
+    },
+    {
+      "id": "queens-indian",
+      "name": "Queen's Indian Setup",
+      "summary": "Black plays ...e6, ...b6 and ...Bb7. White builds the London, plays h3 and Bd3, and castles.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and controls e4."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "b6",
+          "note": "Black prepares ...Bb7."
+        },
+        {
+          "san": "Nd2",
+          "note": "White develops, controlling e4."
+        },
+        {
+          "san": "Bb7",
+          "note": "The bishop eyes e4."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White develops."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops."
+        },
+        {
+          "san": "h3",
+          "note": "White gives the bishop a retreat."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Bd3",
+          "note": "The bishop eyes h7 and e4."
+        },
+        {
+          "san": "d6",
+          "note": "Black controls e5."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black controls e4; White plans e4 or a kingside push.",
+        "plans": [
+          "Prepare e4 with Qe2.",
+          "Kingside attack with Ne5 and Qf3.",
+          "Keep the bishop on h2 if attacked."
+        ],
+        "opponentPlans": [
+          "...Nh5 to trade the f4-bishop.",
+          "...cxd4 and ...Nd5."
+        ],
+        "pitfalls": [
+          "Watch ...Nh5.",
+          "Don't allow ...Ne4 for free."
+        ]
+      }
+    },
+    {
+      "id": "c5-exchange",
+      "name": "Early c5 Exchange",
+      "summary": "Black plays ...c5 straight away. White takes back with the e-pawn after ...cxd4, reaching a reversed Carlsbad structure with an easy plan.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and controls e4."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4 at once."
+        },
+        {
+          "san": "e3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black exchanges."
+        },
+        {
+          "san": "exd4",
+          "note": "White recaptures towards the centre; the e-file opens."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes the centre."
+        },
+        {
+          "san": "c3",
+          "note": "White builds a solid chain."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nd2",
+          "note": "White develops."
+        },
+        {
+          "san": "Bf5",
+          "note": "Black develops the bishop outside the chain."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White develops."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "Be2",
+          "note": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black challenges the London bishop."
+        },
+        {
+          "san": "Bxd6",
+          "note": "White trades."
+        },
+        {
+          "san": "Qxd6",
+          "note": "Black recaptures."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "A reversed Carlsbad structure: White has the e5-outpost and kingside chances; Black has a queenside minority attack.",
+        "plans": [
+          "Use e5 for a knight.",
+          "Play Re1 and Nf1–g3.",
+          "Kingside attack with Ne5 and f4."
+        ],
+        "opponentPlans": [
+          "Minority attack with ...b5–b4.",
+          "...Ne4 to trade pieces."
+        ],
+        "pitfalls": [
+          "Don't let ...b4 break your queenside.",
+          "Keep the e5-square under control."
+        ]
+      }
+    },
+    {
+      "id": "symmetrical",
+      "name": "Symmetrical Bishop Setup",
+      "summary": "Black copies White with ...Bf5. White trades bishops with Bd3, builds the set-up and gets an easy, safe position.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre with the queen's pawn."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Bf4",
+          "note": "The London System: the bishop comes out before e3 locks it in. White aims for e3, c3, Nd2, Ngf3 and Bd3: a solid, easy set-up."
+        },
+        {
+          "san": "Bf5",
+          "note": "Black copies with the light-squared bishop."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "Bd3",
+          "note": "White offers a bishop trade."
+        },
+        {
+          "san": "Bxd3",
+          "note": "Black trades."
+        },
+        {
+          "san": "Qxd3",
+          "note": "White recaptures with the queen."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nd2",
+          "note": "White develops."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black challenges the London bishop."
+        },
+        {
+          "san": "Bg3",
+          "note": "White keeps the bishop."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "A balanced position. White plans e4; Black plans ...c4 or ...e5.",
+        "plans": [
+          "Prepare e4 with Rfe1.",
+          "Use the e5-square.",
+          "Keep the bishop on g3."
+        ],
+        "opponentPlans": [
+          "...c4 to gain queenside space.",
+          "...e5 to free the position."
+        ],
+        "pitfalls": [
+          "Watch ...c4 hitting the queen.",
+          "Don't allow ...e5 for free."
+        ]
+      }
+    }
+  ]
+}

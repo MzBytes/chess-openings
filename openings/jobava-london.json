@@ -1,0 +1,440 @@
+{
+  "id": "jobava-london",
+  "name": "Jobava London",
+  "eco": "D00",
+  "side": "white",
+  "summary": "An aggressive version of the London with Nc3 and Bf4. White aims for Nb5 to hit c7, or f3, g4 and h4 to attack on the kingside. It's less solid than the normal London but very dangerous in practice.",
+  "lines": [
+    {
+      "id": "main-e6",
+      "name": "Main Line",
+      "summary": "Black plays the solid ...e6. White jumps with Nb5 to hit c7, then builds a London-type set-up with tempo.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Jobava London: the knight goes to c3, blocking the c-pawn but preparing Nb5 and an aggressive kingside plan."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop comes out. With Nc3 and Bf4, White eyes c7 and gets ready for Nb5 tricks."
+        },
+        {
+          "san": "e6",
+          "note": "The most popular reply: solid and flexible."
+        },
+        {
+          "san": "Nb5",
+          "note": "White hits c7, the typical Jobava idea."
+        },
+        {
+          "san": "Na6",
+          "note": "Black defends c7."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4 and takes the b4-square away from Black's pieces."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "Bd3",
+          "note": "White develops, aiming at h7."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has easy development and kingside chances; Black is solid.",
+        "plans": [
+          "Kingside attack with Ne5, Qf3 and g4.",
+          "Bring the b5-knight back via a3 or c3.",
+          "Keep the bishop pair."
+        ],
+        "opponentPlans": [
+          "...c4 and ...b5 queenside expansion.",
+          "...Nc7 to trade the b5-knight."
+        ],
+        "pitfalls": [
+          "Don't leave the b5-knight stranded.",
+          "Watch ...Nh5 trading the bishop."
+        ]
+      }
+    },
+    {
+      "id": "c5",
+      "name": "Early c5",
+      "summary": "Black attacks d4 with ...c5. White takes back with the e-pawn after ...cxd4, gets the e-file and plays Ne5.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Jobava London: the knight goes to c3, blocking the c-pawn but preparing Nb5 and an aggressive kingside plan."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop comes out. With Nc3 and Bf4, White eyes c7 and gets ready for Nb5 tricks."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "e3",
+          "note": "White supports d4."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black trades."
+        },
+        {
+          "san": "exd4",
+          "note": "White recaptures; the e-file opens."
+        },
+        {
+          "san": "a6",
+          "note": "Black stops Nb5."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Be2",
+          "note": "White develops."
+        },
+        {
+          "san": "Bg4",
+          "note": "Black pins the knight."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "Ne5",
+          "note": "White steps out of the pin and offers to trade light-squared bishops."
+        },
+        {
+          "san": "Bxe2",
+          "note": "Black trades."
+        },
+        {
+          "san": "Qxe2",
+          "note": "White recaptures."
+        }
+      ],
+      "middlegame": {
+        "overview": "A Carlsbad-like structure with the e5-knight strong.",
+        "plans": [
+          "Use e5 and the e-file.",
+          "Kingside attack with Qf3 and Re1–e3.",
+          "Keep the e5-knight."
+        ],
+        "opponentPlans": [
+          "...Nxe5 to remove the knight.",
+          "Minority attack with ...b5."
+        ],
+        "pitfalls": [
+          "Don't let ...Nxe5 dxe5 leave a weak pawn.",
+          "Watch the c-file."
+        ]
+      }
+    },
+    {
+      "id": "a6",
+      "name": "Modern Variation",
+      "summary": "Black plays ...a6 to stop Nb5. White builds the set-up with e3 and Nf3, then plays Ne5 and Bd3.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Jobava London: the knight goes to c3, blocking the c-pawn but preparing Nb5 and an aggressive kingside plan."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop comes out. With Nc3 and Bf4, White eyes c7 and gets ready for Nb5 tricks."
+        },
+        {
+          "san": "a6",
+          "note": "Black stops Nb5."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "c5",
+          "note": "Black attacks d4."
+        },
+        {
+          "san": "Ne5",
+          "note": "The knight lands on e5."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black challenges the knight."
+        },
+        {
+          "san": "Bd3",
+          "note": "White develops, aiming at h7."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black challenges the f4-bishop."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has the e5-knight and kingside chances; Black has central space.",
+        "plans": [
+          "Attack with Qf3–h3.",
+          "Keep the e5-knight.",
+          "Play f4 to support it."
+        ],
+        "opponentPlans": [
+          "...Nxe5 and ...cxd4.",
+          "...Qc7 hitting e5."
+        ],
+        "pitfalls": [
+          "Watch ...cxd4 exd4 Nxd4 tricks.",
+          "Don't leave e5 underprotected."
+        ]
+      }
+    },
+    {
+      "id": "g6",
+      "name": "King's Indian Setup",
+      "summary": "Black fianchettoes. White plays Nb5 to tie Black to c7, then c4 to fight for the centre.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Jobava London: the knight goes to c3, blocking the c-pawn but preparing Nb5 and an aggressive kingside plan."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop comes out. With Nc3 and Bf4, White eyes c7 and gets ready for Nb5 tricks."
+        },
+        {
+          "san": "g6",
+          "note": "Black fianchettoes."
+        },
+        {
+          "san": "Nb5",
+          "note": "White hits c7."
+        },
+        {
+          "san": "Na6",
+          "note": "Black defends c7."
+        },
+        {
+          "san": "e3",
+          "note": "White builds the set-up."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop takes the long diagonal."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "c4",
+          "note": "White hits d5."
+        },
+        {
+          "san": "c6",
+          "note": "Black kicks the b5-knight."
+        },
+        {
+          "san": "Nc3",
+          "note": "The knight retreats to a good square."
+        }
+      ],
+      "middlegame": {
+        "overview": "A Grünfeld-like structure; White has central control.",
+        "plans": [
+          "Play cxd5 and build pressure on the c-file.",
+          "Use Rc1 and Be2.",
+          "Keep the f4-bishop."
+        ],
+        "opponentPlans": [
+          "...Bf5 and ...Nc7–e6.",
+          "...dxc4 to open lines."
+        ],
+        "pitfalls": [
+          "Watch the long diagonal.",
+          "Don't leave d4 weak."
+        ]
+      }
+    },
+    {
+      "id": "bf5",
+      "name": "Bishop f5 Setup",
+      "summary": "Black copies with ...Bf5. White goes for the aggressive f3, g4 and h4 to chase the bishop.",
+      "moves": [
+        {
+          "san": "d4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes an equal share of the centre."
+        },
+        {
+          "san": "Nc3",
+          "note": "The Jobava London: the knight goes to c3, blocking the c-pawn but preparing Nb5 and an aggressive kingside plan."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop comes out. With Nc3 and Bf4, White eyes c7 and gets ready for Nb5 tricks."
+        },
+        {
+          "san": "Bf5",
+          "note": "Black develops the bishop."
+        },
+        {
+          "san": "f3",
+          "note": "White prepares g4."
+        },
+        {
+          "san": "e6",
+          "note": "Black opens the f8-bishop."
+        },
+        {
+          "san": "g4",
+          "note": "White chases the bishop."
+        },
+        {
+          "san": "Bg6",
+          "note": "The bishop retreats."
+        },
+        {
+          "san": "h4",
+          "note": "White threatens h5, trapping the bishop."
+        },
+        {
+          "san": "h5",
+          "note": "Black stops h5."
+        },
+        {
+          "san": "g5",
+          "note": "White kicks the knight."
+        },
+        {
+          "san": "Nfd7",
+          "note": "The knight retreats."
+        },
+        {
+          "san": "e4",
+          "note": "White opens the centre while Black is cramped."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has a big space advantage; Black is solid but cramped.",
+        "plans": [
+          "Open the centre with e4 and exd5.",
+          "Use the extra space for a kingside attack.",
+          "Keep the bishop pair."
+        ],
+        "opponentPlans": [
+          "...c5 and ...Nc6 to hit d4.",
+          "...Bb4 to pin."
+        ],
+        "pitfalls": [
+          "Don't over-extend.",
+          "Watch ...Bb4 pins."
+        ]
+      }
+    }
+  ]
+}

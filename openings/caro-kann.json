@@ -1,0 +1,1199 @@
+{
+  "id": "caro-kann",
+  "name": "Caro-Kann Defence",
+  "eco": "B10–B19",
+  "side": "black",
+  "summary": "1.e4 c6 followed by 2...d5. Black challenges White's centre straight away, like the French Defence, but keeps the c8-bishop free: it usually comes out to f5 or g4 before ...e6 closes the diagonal. The result is a very solid pawn structure with few weaknesses. Black accepts a little less space in return for an easier, healthier middlegame and a good endgame.",
+  "lines": [
+    {
+      "id": "classical",
+      "name": "Classical Variation",
+      "summary": "The main line. Black trades on e4, develops the bishop to f5 with tempo, and reaches a very solid position. White usually gains space with h4–h5; Black stays compact and often castles queenside or keeps the king flexible.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d4",
+          "note": "Two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White defends e4 with a developing move (3.Nd2 is similar)."
+        },
+        {
+          "san": "dxe4",
+          "note": "Black releases the tension. This gives White the d4-pawn in the centre, but Black gets free development and a light-squared bishop with a clear path."
+        },
+        {
+          "san": "Nxe4",
+          "note": "White recaptures with the knight, which now stands in the centre."
+        },
+        {
+          "san": "Bf5",
+          "note": "The Classical: the bishop develops with tempo on the e4-knight. 4...Nd7 (the Karpov) is the main alternative."
+        },
+        {
+          "san": "Ng3",
+          "note": "The knight retreats with tempo on the bishop."
+        },
+        {
+          "san": "Bg6",
+          "note": "The bishop stays on the b1–h7 diagonal, where it is strong and safe."
+        },
+        {
+          "san": "h4",
+          "note": "White threatens h5 to trap the bishop on g6 and gains kingside space."
+        },
+        {
+          "san": "h6",
+          "note": "Black gives the bishop the h7 escape square. Note the order: ...h6 now so the bishop can drop back after h5."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares Ne5 ideas to trade the g6-bishop."
+        },
+        {
+          "san": "Nd7",
+          "note": "Very important. This knight controls e5 so White's knight cannot jump in there comfortably."
+        },
+        {
+          "san": "h5",
+          "note": "White gains space and forces the bishop to h7. The h5-pawn also cramps Black's kingside, which is why Black often castles queenside."
+        },
+        {
+          "san": "Bh7",
+          "note": "The bishop stays on the b1–h7 diagonal, still eyeing White's queenside."
+        },
+        {
+          "san": "Bd3",
+          "note": "White offers to trade light-squared bishops, removing Black's most active piece and developing with tempo."
+        },
+        {
+          "san": "Bxd3",
+          "note": "Black accepts the trade. White's queen gets pulled forward to d3, where it can later be targeted."
+        },
+        {
+          "san": "Qxd3",
+          "note": "The queen recaptures and eyes the kingside."
+        },
+        {
+          "san": "e6",
+          "note": "Black solidifies d5/f5 and opens the f8-bishop. The pawn structure c6–e6 is very hard to break."
+        },
+        {
+          "san": "Bd2",
+          "note": "White prepares to castle queenside, a typical plan in this line."
+        },
+        {
+          "san": "Ngf6",
+          "note": "Natural development. The knight defends the kingside and controls e4 and d5."
+        },
+        {
+          "san": "O-O-O",
+          "note": "White castles long, with the king safe on the queenside and the rooks ready for d- and h-file play."
+        },
+        {
+          "san": "Be7",
+          "note": "Black finishes development. Depending on White's setup, Black will castle on either side, often queenside after ...Qc7 to avoid White's kingside space."
+        }
+      ],
+      "middlegame": {
+        "overview": "A strategically rich position. White has more space (pawns on d4 and h5) and a lead in development. Black is very solid, with no weak pawns and pieces that coordinate well. Black often has the better endgame because White's h5-pawn can become weak.",
+        "plans": [
+          "Castle: queenside after ...Qc7 and ...O-O-O is common; kingside is possible but face the h5-pawn.",
+          "Break with ...c5 to open lines against White's king and challenge d4.",
+          "Trade pieces. Every exchange improves Black's chances, since the h5-pawn and White's space matter less in the endgame.",
+          "Use the f5 and d5 squares for knights; Nd5 and Nf5 can be very strong posts."
+        ],
+        "opponentPlans": [
+          "Use the space advantage to build pressure with Ne4, Kb1, Qe2 and Rhe1.",
+          "Play Ne5 to exchange Black's defenders or to support a kingside push.",
+          "Play c4 and d5 to open the centre if Black's king is still in the middle."
+        ],
+        "pitfalls": [
+          "Always meet h4 with ...h6 before h5 traps the g6-bishop.",
+          "Avoid ...g6 or ...g5 to challenge the h5-pawn: it only creates holes. Leave the h6-pawn where it is to keep the kingside closed.",
+          "Watch out for knight sacrifices like Nf5!? (exf5 opens the e-file against your king) and Ne5 followed by Nxf7 while your king sits in the centre."
+        ]
+      }
+    },
+    {
+      "id": "advance-short",
+      "name": "Advance Variation: Short System",
+      "summary": "White grabs space with 3.e5 and develops quietly. Black puts the bishop outside the pawn chain on f5, then plays ...e6, ...Nd7, ...Nh6–f5 and castles, before hitting the centre with ...c5.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre and opens lines for the queen and the f1-bishop."
+        },
+        {
+          "san": "c6",
+          "note": "The Caro-Kann move. It prepares ...d5 so that if White ever plays exd5, Black can recapture with the c-pawn and keep a pawn in the centre. It also leaves the c8-bishop's diagonal open."
+        },
+        {
+          "san": "d4",
+          "note": "White builds the ideal two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "The point of 1...c6: Black challenges e4 at once. White now has to decide what to do with the attacked pawn."
+        },
+        {
+          "san": "e5",
+          "note": "The Advance Variation. White gains space and takes the f6-square from Black's knight, but the pawn on e5 can later become a target."
+        },
+        {
+          "san": "Bf5",
+          "note": "Key idea: get the light-squared bishop OUT before playing ...e6. In the French Defence this bishop gets stuck behind the pawns; in the Caro-Kann it becomes active."
+        },
+        {
+          "san": "Nf3",
+          "note": "The Short System: calm, solid development. White wants to castle and only later choose a plan (c3, Nbd2, sometimes c4)."
+        },
+        {
+          "san": "e6",
+          "note": "Now ...e6 is fine, because the bishop is already outside the chain. It supports d5 and opens the f8-bishop."
+        },
+        {
+          "san": "Be2",
+          "note": "White simply prepares to castle. The bishop on e2 is modest, but it avoids an early Bd3 trade of light-squared bishops and keeps options like Nh4 (supported by the e2-bishop) to hunt Black's bishop."
+        },
+        {
+          "san": "Nd7",
+          "note": "Flexible. The knight supports a later ...c5 and can go to b6. With White's pawn on e5 taking f6, the g8-knight will develop via h6 instead."
+        },
+        {
+          "san": "O-O",
+          "note": "White completes kingside safety first."
+        },
+        {
+          "san": "Bg6",
+          "note": "A useful prophylactic retreat. It sidesteps Nh4 (which would trade the bishop) and defends the f5-square that the g8-knight is heading for."
+        },
+        {
+          "san": "Nbd2",
+          "note": "The knight heads to b3 to control c5 and stop Black's freeing ...c5 break."
+        },
+        {
+          "san": "Nh6",
+          "note": "The standard knight route in the Advance: Ne7 would be passive, so the knight goes h6–f5, where it pressures d4 and is protected by the g6-bishop."
+        },
+        {
+          "san": "Nb3",
+          "note": "White fights for c5 and frees d2 for the c1-bishop."
+        },
+        {
+          "san": "Nf5",
+          "note": "The knight lands on its ideal square, hitting d4 and e3 and covering h4 and g3."
+        },
+        {
+          "san": "c3",
+          "note": "White reinforces d4 against the knight and a future ...c5."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops the last minor piece and prepares to castle. The bishop is modest on e7 but covers the dark squares around the king."
+        },
+        {
+          "san": "Bd3",
+          "note": "White offers to trade on f5 to remove the strong knight."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles. If Bxf5, Black recaptures Bxf5 and keeps an active light-squared bishop and firm control of the light squares, with a comfortable, healthy position."
+        }
+      ],
+      "middlegame": {
+        "overview": "A closed, French-like centre with pawns on e5/d4 vs e6/d5, except that Black's light-squared bishop is active rather than locked in. Black has no weaknesses and a sound plan of breaking the chain.",
+        "plans": [
+          "Prepare and play ...c5 (often after ...Qb6 or ...Rc8) to attack d4, the base of White's chain.",
+          "Use the f5-knight and ...Qb6 to pile pressure on d4.",
+          "If the centre stays closed, a later ...f6 can challenge e5; only do this once your king is safe.",
+          "Keep the light-squared bishop: avoid letting White trade it cheaply with Nh4 or Bd3 at a bad moment."
+        ],
+        "opponentPlans": [
+          "Stop ...c5 with Nb3, Be3 and pressure on c5.",
+          "Gain kingside space with g4 to chase the f5-knight, or Nh4 to trade it.",
+          "Use the space advantage for a slow kingside attack, with ideas like Re1, Nf1–g3 and Qd2."
+        ],
+        "pitfalls": [
+          "Do not play ...c5 too early while d4 is well defended and your king is still in the centre. White can open the position against you.",
+          "Watch out for g4 hitting the knight on f5. Keep h6 or e7 available as a retreat, or be ready to answer with ...Nxd4 tactics when they work.",
+          "Avoid ...f6 while your king is uncastled, because it weakens e6 and the a2–g8 diagonal."
+        ]
+      }
+    },
+    {
+      "id": "modern",
+      "name": "Modern Variation",
+      "summary": "White defends e4 with the queen's knight from d2 instead of c3. After 3...dxe4 4.Nxe4 Bf5 it is the same position as the Classical, so the plans are identical; the d2-knight just keeps the c-pawn free to move.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d4",
+          "note": "Two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "Nd2",
+          "note": "The Modern Variation: White defends e4 with the knight from d2, keeping the c-pawn free (c3 or c4 later) and avoiding pins with ...Bb4."
+        },
+        {
+          "san": "dxe4",
+          "note": "Black releases the tension. This gives White the d4-pawn in the centre, but Black gets free development and a light-squared bishop with a clear path."
+        },
+        {
+          "san": "Nxe4",
+          "note": "White recaptures. From here it is exactly the Classical Variation."
+        },
+        {
+          "san": "Bf5",
+          "note": "The Classical: the bishop develops with tempo on the e4-knight. 4...Nd7 (the Karpov) is the main alternative."
+        },
+        {
+          "san": "Ng3",
+          "note": "The knight retreats with tempo on the bishop."
+        },
+        {
+          "san": "Bg6",
+          "note": "The bishop stays on the b1–h7 diagonal, where it is strong and safe."
+        },
+        {
+          "san": "h4",
+          "note": "White threatens h5 to trap the bishop on g6 and gains kingside space."
+        },
+        {
+          "san": "h6",
+          "note": "Black gives the bishop the h7 escape square. Note the order: ...h6 now so the bishop can drop back after h5."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares Ne5 ideas to trade the g6-bishop."
+        },
+        {
+          "san": "Nd7",
+          "note": "Very important. This knight controls e5 so White's knight cannot jump in there comfortably."
+        },
+        {
+          "san": "h5",
+          "note": "White gains space and forces the bishop to h7. The h5-pawn also cramps Black's kingside, which is why Black often castles queenside."
+        },
+        {
+          "san": "Bh7",
+          "note": "The bishop stays on the b1–h7 diagonal, still eyeing White's queenside."
+        },
+        {
+          "san": "Bd3",
+          "note": "White offers to trade light-squared bishops, removing Black's most active piece and developing with tempo."
+        },
+        {
+          "san": "Bxd3",
+          "note": "Black accepts the trade. White's queen gets pulled forward to d3, where it can later be targeted."
+        },
+        {
+          "san": "Qxd3",
+          "note": "The queen recaptures and eyes the kingside."
+        },
+        {
+          "san": "e6",
+          "note": "Black solidifies d5/f5 and opens the f8-bishop. The pawn structure c6–e6 is very hard to break."
+        },
+        {
+          "san": "Bd2",
+          "note": "White prepares to castle queenside, a typical plan in this line."
+        },
+        {
+          "san": "Ngf6",
+          "note": "Natural development. The knight defends the kingside and controls e4 and d5."
+        },
+        {
+          "san": "O-O-O",
+          "note": "White castles long, with the king safe on the queenside and the rooks ready for d- and h-file play."
+        },
+        {
+          "san": "Be7",
+          "note": "Black finishes development. Depending on White's setup, Black will castle on either side, often queenside after ...Qc7 to avoid White's kingside space."
+        }
+      ],
+      "middlegame": {
+        "overview": "A strategically rich position. White has more space (pawns on d4 and h5) and a lead in development. Black is very solid, with no weak pawns and pieces that coordinate well. Black often has the better endgame because White's h5-pawn can become weak.",
+        "plans": [
+          "Castle: queenside after ...Qc7 and ...O-O-O is common; kingside is possible but face the h5-pawn.",
+          "Break with ...c5 to open lines against White's king and challenge d4.",
+          "Trade pieces. Every exchange improves Black's chances, since the h5-pawn and White's space matter less in the endgame.",
+          "Use the f5 and d5 squares for knights; Nd5 and Nf5 can be very strong posts."
+        ],
+        "opponentPlans": [
+          "Use the space advantage to build pressure with Ne4, Kb1, Qe2 and Rhe1.",
+          "Play Ne5 to exchange Black's defenders or to support a kingside push.",
+          "Play c4 and d5 to open the centre if Black's king is still in the middle."
+        ],
+        "pitfalls": [
+          "Always meet h4 with ...h6 before h5 traps the g6-bishop.",
+          "Avoid ...g6 or ...g5 to challenge the h5-pawn: it only creates holes. Leave the h6-pawn where it is to keep the kingside closed.",
+          "Watch out for knight sacrifices like Nf5!? (exf5 opens the e-file against your king) and Ne5 followed by Nxf7 while your king sits in the centre."
+        ]
+      }
+    },
+    {
+      "id": "panov-botvinnik",
+      "name": "Panov–Botvinnik Attack",
+      "summary": "White plays c4 to create an isolated queen's pawn (IQP) position. White gets active pieces and attacking chances; Black gets a solid blockade on d5 and good long-term prospects against the isolated pawn.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d4",
+          "note": "Two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "exd5",
+          "note": "White exchanges in the centre."
+        },
+        {
+          "san": "cxd5",
+          "note": "Black recaptures towards the centre."
+        },
+        {
+          "san": "c4",
+          "note": "The Panov–Botvinnik. White attacks d5 and aims for an open, dynamic game."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and defends d5."
+        },
+        {
+          "san": "Nc3",
+          "note": "White adds pressure on d5."
+        },
+        {
+          "san": "e6",
+          "note": "Black supports d5 and opens the f8-bishop. This leads to IQP structures similar to the Queen's Gambit."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops."
+        },
+        {
+          "san": "Be7",
+          "note": "Solid development; the bishop protects the kingside and prepares castling."
+        },
+        {
+          "san": "cxd5",
+          "note": "White releases the tension. After the recapture, White will have an isolated d-pawn."
+        },
+        {
+          "san": "Nxd5",
+          "note": "Black recaptures with the knight, which takes the key blockading square in front of the isolated pawn."
+        },
+        {
+          "san": "Bd3",
+          "note": "White aims the bishop at Black's king. IQP positions favour the side with active pieces."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and puts pressure on d4."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Re1",
+          "note": "White puts the rook on the e-file, preparing Ne5 and kingside pressure."
+        },
+        {
+          "san": "Bf6",
+          "note": "The bishop increases pressure on d4 and defends the kingside."
+        },
+        {
+          "san": "Be4",
+          "note": "White re-routes the bishop to the long diagonal to pressure d5 and the c6-knight."
+        },
+        {
+          "san": "Nce7",
+          "note": "Black reinforces the d5 blockade and keeps the position solid. The knight can go to f5 or g6 later."
+        }
+      ],
+      "middlegame": {
+        "overview": "A classic isolated-queen's-pawn position. White has active pieces, the e5-outpost and kingside chances. Black has a firm blockade on d5 and targets the d4-pawn, which gets weaker as pieces come off.",
+        "plans": [
+          "Blockade d5 and keep it: a knight on d5 is your best piece.",
+          "Pressure d4 with ...Bf6, ...Nc6/...Nf5, ...Qd6/...Qb6 and rooks on the d-file.",
+          "Trade pieces. Each exchange weakens White's attack and makes the isolated pawn a bigger problem.",
+          "Develop the c8-bishop to b7 or d7, usually after ...b6 or ...Bd7."
+        ],
+        "opponentPlans": [
+          "Kingside attack: Ne5, Qd3, Bc2 aiming at h7, with Rook lifts via e3.",
+          "The d4–d5 pawn break to open lines when Black's pieces are loose.",
+          "Keep pieces on the board and avoid an endgame."
+        ],
+        "pitfalls": [
+          "Watch out for the Bxh7+ and Qd3 battery against h7.",
+          "Do not let White play d5 for free; keep the blockade strong.",
+          "Avoid passive play: Black must actively pressure d4, not just defend."
+        ]
+      }
+    },
+    {
+      "id": "two-knights",
+      "name": "Two Knights Attack",
+      "summary": "White develops both knights instead of playing d4. Black takes the opportunity to trade the light-squared bishop for the f3-knight with ...Bg4 and ...Bxf3, then builds a solid centre.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops instead of playing d4, keeping options open."
+        },
+        {
+          "san": "d5",
+          "note": "Black still strikes at e4."
+        },
+        {
+          "san": "Nf3",
+          "note": "The Two Knights: White defends e4 indirectly (if ...dxe4, Nxe4) and develops."
+        },
+        {
+          "san": "Bg4",
+          "note": "Black pins the f3-knight and prepares to give the bishop for it, because without d4 White's light squares are not easy to exploit."
+        },
+        {
+          "san": "h3",
+          "note": "White asks the question."
+        },
+        {
+          "san": "Bxf3",
+          "note": "Black gives up the bishop pair to gain time: White's queen is drawn to f3, a little exposed, and Black can quickly build a solid c6/d5/e6 pawn chain on light squares that makes up for the missing bishop."
+        },
+        {
+          "san": "Qxf3",
+          "note": "White recaptures with the queen, gaining the bishop pair."
+        },
+        {
+          "san": "e6",
+          "note": "Black builds a solid pawn chain on light squares (c6, d5, e6), which compensates for the missing light-squared bishop."
+        },
+        {
+          "san": "d3",
+          "note": "White supports e4 and prepares g3/Bg2 or Be2 and long castling."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and puts more pressure on e4."
+        },
+        {
+          "san": "Bd2",
+          "note": "White prepares castling queenside."
+        },
+        {
+          "san": "Nbd7",
+          "note": "The knight supports e5 and f6 and can go to b6 or c5."
+        },
+        {
+          "san": "O-O-O",
+          "note": "White castles long and prepares a kingside pawn storm with g4."
+        },
+        {
+          "san": "d4",
+          "note": "Black gains space and kicks the c3-knight away, preparing ...c5 and play against White's king."
+        },
+        {
+          "san": "Ne2",
+          "note": "The knight retreats; it may head for g3 or f4."
+        },
+        {
+          "san": "c5",
+          "note": "Black solidifies d4 and prepares a queenside attack with ...Qa5, ...b5 and ...c4."
+        }
+      ],
+      "middlegame": {
+        "overview": "Opposite-side castling is common. White has the bishop pair and kingside space; Black has a solid centre, a space advantage on the queenside and clear attacking plans.",
+        "plans": [
+          "Attack on the queenside: ...Qa5, ...b5, ...c4 and ...Rb8 or ...Rc8.",
+          "Use the e5-square for a knight; Black's knights can be better than White's bishops in this closed centre.",
+          "Keep the centre closed so White's bishops have limited scope.",
+          "Castle kingside after ...Be7 only once you have a plan against g4–g5."
+        ],
+        "opponentPlans": [
+          "Kingside pawn storm with g4, g5 and h4 to open lines against Black's king.",
+          "f4 to break the centre and free the bishops.",
+          "Use the bishop pair once the position opens."
+        ],
+        "pitfalls": [
+          "Do not open the centre for White's bishops.",
+          "Do not castle kingside straight into g4–g5; time it.",
+          "If White plays e5 at the right moment, have ...Nd5 ready rather than letting the f6-knight be kicked to a bad square."
+        ]
+      }
+    },
+    {
+      "id": "tal",
+      "name": "Advance Variation: Tal Variation",
+      "summary": "White answers 3...Bf5 with an immediate h4, threatening g4 and h5 to trap or chase the bishop. Black stops this with ...h5, then plays ...e6 and ...Ne7 and uses the g4-square and the weakened g5-pawn chain later.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5 while keeping the c8-bishop's diagonal open."
+        },
+        {
+          "san": "d4",
+          "note": "Classical two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "e5",
+          "note": "The Advance Variation: White gains space."
+        },
+        {
+          "san": "Bf5",
+          "note": "The bishop comes out before ...e6 locks it in."
+        },
+        {
+          "san": "h4",
+          "note": "The Tal Variation. White threatens g4 to chase the bishop and h5 to cramp it, gaining kingside space with tempo."
+        },
+        {
+          "san": "h5",
+          "note": "The key reply. It stops h5 for good and gives the bishop a permanent home on the h7–b1 diagonal. The g5-square becomes weak for Black, but g4 also becomes a good square for Black's pieces."
+        },
+        {
+          "san": "c4",
+          "note": "White attacks the centre from the other side, trying to open lines before Black finishes development."
+        },
+        {
+          "san": "e6",
+          "note": "Black supports d5 and opens the f8-bishop, the standard Caro-Kann structure."
+        },
+        {
+          "san": "Nc3",
+          "note": "White adds pressure on d5."
+        },
+        {
+          "san": "Ne7",
+          "note": "In the Advance, the g8-knight usually goes to e7 (f6 is taken by the e5-pawn). From e7 it supports d5 and can go to f5 or c6."
+        },
+        {
+          "san": "Nge2",
+          "note": "The knight heads for g3 to hit the f5-bishop, and it does not block the f-pawn."
+        },
+        {
+          "san": "dxc4",
+          "note": "Black releases the tension to win time: White must spend a move recapturing on c4."
+        },
+        {
+          "san": "Ng3",
+          "note": "The knight attacks the bishop."
+        },
+        {
+          "san": "Bg6",
+          "note": "The bishop stays on its diagonal. Thanks to ...h5, it can't be trapped."
+        },
+        {
+          "san": "Bxc4",
+          "note": "White regains the pawn and develops."
+        },
+        {
+          "san": "Nd7",
+          "note": "Black develops. The d7-knight can go to b6 to hit the c4-bishop, and the e7-knight is ready for f5, pressing on d4."
+        }
+      ],
+      "middlegame": {
+        "overview": "A French-type structure where Black's light-squared bishop is active and the kingside pawns are fixed on h4/h5. Black is solid and aims at White's d4 and e5 pawns.",
+        "plans": [
+          "Put a knight on f5 (from e7 or d7) to hit d4 and the g3-knight; it can't be chased by g4 any more.",
+          "Pressure d4 with ...Nb6/...Nf5 and ...Qb6, and later break with ...c5.",
+          "Castle queenside or keep the king in the centre: the kingside is weakened by ...h5.",
+          "Use the g4-square for a knight or bishop when it gives tempo on White's pieces."
+        ],
+        "opponentPlans": [
+          "Use the g5-square: Bg5 to pin or trade Black's pieces.",
+          "Play Nxh5 tricks if the h5-pawn is undefended.",
+          "Break with d5 or f4–f5 when Black is behind in development."
+        ],
+        "pitfalls": [
+          "Always answer h4 with ...h5 (or ...h6) before g4/h5 can trap the bishop.",
+          "Don't castle kingside quickly: with pawns on h5 and White's h4, a Nxh5 or g4 lever can open your king.",
+          "Watch Bg5 pins on an e7-knight or queen."
+        ]
+      }
+    },
+    {
+      "id": "exchange",
+      "name": "Exchange Variation",
+      "summary": "White releases the tension, reaching a symmetrical structure similar to a Queen's Gambit Declined Exchange with colours reversed. Black develops the queen's bishop to g4 before ...e6 and gets a comfortable, active game.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d4",
+          "note": "Two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "exd5",
+          "note": "The Exchange Variation. White avoids theory and aims for a slow, positional game."
+        },
+        {
+          "san": "cxd5",
+          "note": "Black recaptures towards the centre. The c-file is now half-open for Black, and the e-file for White."
+        },
+        {
+          "san": "Bd3",
+          "note": "White develops the bishop to its best diagonal, aiming at h7, and controls f5 to discourage ...Bf5."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and puts pressure on d4."
+        },
+        {
+          "san": "c3",
+          "note": "White supports d4 and builds a Carlsbad-type structure (with colours reversed)."
+        },
+        {
+          "san": "Nf6",
+          "note": "Natural development; it also covers h7 and e4."
+        },
+        {
+          "san": "Bf4",
+          "note": "The bishop develops outside the pawn chain before Nd2 and Ngf3."
+        },
+        {
+          "san": "Bg4",
+          "note": "Black's light-squared bishop comes out actively before ...e6 locks it in. It controls f3 and d1 and can trade itself for White's g1-knight once it reaches f3."
+        },
+        {
+          "san": "Qb3",
+          "note": "White hits b7 and d5 at once, exploiting the fact that the c8-bishop has left."
+        },
+        {
+          "san": "Qd7",
+          "note": "Black defends b7 directly with the queen (Qxb7?? Qxb7 loses White's queen) and keeps the queen out of reach of White's minor pieces."
+        },
+        {
+          "san": "Nd2",
+          "note": "White develops, keeping f3 for the other knight."
+        },
+        {
+          "san": "e6",
+          "note": "Black solidifies d5 and opens the f8-bishop."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White completes development."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black offers to trade dark-squared bishops; White's f4-bishop is one of White's best pieces."
+        },
+        {
+          "san": "Bxd6",
+          "note": "White exchanges."
+        },
+        {
+          "san": "Qxd6",
+          "note": "The queen recaptures, centralised and eyeing f4 and h2."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles too."
+        },
+        {
+          "san": "Rae1",
+          "note": "White places the rook on the half-open e-file, preparing Ne5 or kingside play."
+        },
+        {
+          "san": "Rab8",
+          "note": "Black prepares the minority attack: ...b5–b4 to create a weakness in White's queenside pawn structure."
+        }
+      ],
+      "middlegame": {
+        "overview": "A reversed Carlsbad structure. Black has a half-open c-file and a queenside pawn majority to use for a minority attack. White has the e-file, the e5-outpost and kingside chances.",
+        "plans": [
+          "Minority attack: ...b5–b4 to break up White's c3/b2 pawns and leave a weak pawn on c3 or a backward pawn.",
+          "Double rooks on the c-file to pressure c3.",
+          "Keep a knight ready to challenge e5 (...Nd7 if White's knight lands on e5).",
+          "Trade the light-squared bishop for White's f3-knight when it helps control e5."
+        ],
+        "opponentPlans": [
+          "Use the e5-square: Ne5, then f4 and a kingside attack.",
+          "Kingside pressure with the d3-bishop aiming at h7, plus Qc2 and Ng5 ideas.",
+          "Stop the minority attack with a3 and b4 at the right moment."
+        ],
+        "pitfalls": [
+          "Do not grab the b2-pawn with the queen too early; your queen can be trapped.",
+          "Remember the Bxh7+ sacrifice: keep a knight on f6 or the queen guarding h7.",
+          "Do not let a White knight sit on e5 unchallenged."
+        ]
+      }
+    },
+    {
+      "id": "accelerated-panov",
+      "name": "Accelerated Panov Attack",
+      "summary": "White plays c4 on move two instead of d4. Black strikes with ...d5 and after the exchanges takes back on d5 with the knight, reaching an open, comfortable position where White often ends up with an isolated d-pawn.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "c4",
+          "note": "The Accelerated Panov: White grabs space on the queenside and aims for a Panov-type position, but without having committed the d-pawn yet."
+        },
+        {
+          "san": "d5",
+          "note": "Black strikes at once; the c6-pawn is ready to recapture on d5."
+        },
+        {
+          "san": "exd5",
+          "note": "White takes, which opens the position."
+        },
+        {
+          "san": "cxd5",
+          "note": "Black recaptures towards the centre."
+        },
+        {
+          "san": "cxd5",
+          "note": "White takes again. Black will win the pawn back with the knight."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops and attacks d5. Recapturing with the queen would let White gain time with Nc3."
+        },
+        {
+          "san": "Nc3",
+          "note": "White defends d5 for a moment and develops."
+        },
+        {
+          "san": "Nxd5",
+          "note": "Black wins the pawn back. The knight is strong on d5 and can't be kicked by a pawn."
+        },
+        {
+          "san": "Nf3",
+          "note": "White develops and prepares to castle."
+        },
+        {
+          "san": "Nc6",
+          "note": "Natural development, controlling d4 and e5."
+        },
+        {
+          "san": "Bb5",
+          "note": "White pins the c6-knight and adds pressure on Black's queenside."
+        },
+        {
+          "san": "e6",
+          "note": "Black solidifies d5 and opens the f8-bishop. Black's structure has no weaknesses."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Be7",
+          "note": "Black develops and prepares to castle."
+        },
+        {
+          "san": "d4",
+          "note": "White finally plays d4, but now it's an isolated pawn: it can't be supported by another pawn."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles. Black has a firm blockade on d5 and easy development."
+        }
+      ],
+      "middlegame": {
+        "overview": "An isolated-queen's-pawn position (White's d4-pawn) similar to the Panov, but White has spent time on Bb5. Black is solid and has the d5-square; White has activity and attacking chances.",
+        "plans": [
+          "Keep the knight on d5: it blocks the isolated pawn and is your best piece.",
+          "Pressure d4 with ...Bf6, ...Qb6 and rooks on d8.",
+          "Trade minor pieces; the isolated pawn gets weaker in the endgame.",
+          "Develop the c8-bishop to d7 or b7 (after ...b6)."
+        ],
+        "opponentPlans": [
+          "Kingside attack with Bd3, Qe2/Qd3 and Ne5.",
+          "The d4–d5 break when Black's pieces are loose.",
+          "Bxc6 to give Black a weak c-pawn if Black can't recapture well."
+        ],
+        "pitfalls": [
+          "Watch the Bxc6 bxc6 structure change: it can leave you with weak c-pawns.",
+          "Don't drift: actively target d4, or White's attack grows.",
+          "Look out for Bxh7+ ideas once White's bishop reaches d3."
+        ]
+      }
+    },
+    {
+      "id": "kia",
+      "name": "King's Indian Attack",
+      "summary": "A rare but practical choice: White plays d3, Nd2, Ngf3, g3 and Bg2 with a closed centre. Black takes a big centre with ...d5 and ...e5, develops naturally and is very comfortable.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d3",
+          "note": "A modest, flexible move. White plans a King's Indian Attack setup."
+        },
+        {
+          "san": "d5",
+          "note": "Black takes the centre."
+        },
+        {
+          "san": "Nd2",
+          "note": "White defends e4 with the knight, keeping the c-pawn free and planning Ngf3."
+        },
+        {
+          "san": "e5",
+          "note": "Black builds a big centre with pawns on d5 and e5."
+        },
+        {
+          "san": "Ngf3",
+          "note": "White develops and attacks e5."
+        },
+        {
+          "san": "Bd6",
+          "note": "Black defends e5 and develops the bishop to an active square."
+        },
+        {
+          "san": "g3",
+          "note": "White prepares Bg2."
+        },
+        {
+          "san": "Nf6",
+          "note": "Natural development, with pressure on e4."
+        },
+        {
+          "san": "Bg2",
+          "note": "The bishop goes to the long diagonal."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Re8",
+          "note": "The rook supports e5, which will be White's target."
+        },
+        {
+          "san": "Re1",
+          "note": "White adds pressure on e-file."
+        },
+        {
+          "san": "Nbd7",
+          "note": "Black finishes developing. The knight supports e5 and can go to f8 to defend the kingside or c5."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has a comfortable centre and easy development. White's setup is solid but passive; White's main idea is a kingside attack after e5 or an exd5 break.",
+        "plans": [
+          "Keep the centre: pawns on d5 and e5 cramp White.",
+          "Gain queenside space with ...a5, ...b5, ...a4 and ...b4.",
+          "Use the extra space to slowly improve the pieces: ...Bc7, ...Nf8, ...Ng6.",
+          "If White plays exd5, recapture with ...cxd5 and keep a strong centre."
+        ],
+        "opponentPlans": [
+          "exd5 followed by pressure on e5.",
+          "A kingside attack with Nh4, f4 and h4 once the centre is fixed.",
+          "c4 or c3 and d4 to challenge Black's centre."
+        ],
+        "pitfalls": [
+          "Do not open the centre while you are underdeveloped.",
+          "Watch out for Nh4–f5 attacking your d6-bishop.",
+          "Keep the e5-pawn well defended; it is the target of White's play."
+        ]
+      }
+    },
+    {
+      "id": "advance-nc3-g4",
+      "name": "Advance Variation: Van der Wiel Attack",
+      "summary": "The aggressive Advance: White chases the f5-bishop with g4 and h4. Black hits back in the centre with ...c5 at once, and meets h4 with ...h5 to fix the kingside pawns.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5 while keeping the c8-bishop's path open."
+        },
+        {
+          "san": "d4",
+          "note": "Classical two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black immediately strikes at e4."
+        },
+        {
+          "san": "e5",
+          "note": "The Advance: White gains space."
+        },
+        {
+          "san": "Bf5",
+          "note": "Bishop outside the chain before ...e6, as always in the Caro-Kann."
+        },
+        {
+          "san": "Nc3",
+          "note": "A sharper choice than Nf3. White prepares g4 to hunt the f5-bishop, and the knight supports a later Nge2–f4."
+        },
+        {
+          "san": "e6",
+          "note": "Black develops naturally and prepares ...c5. The bishop can retreat along the h7–b1 diagonal."
+        },
+        {
+          "san": "g4",
+          "note": "The point of 4.Nc3: White gains kingside space with tempo on the bishop."
+        },
+        {
+          "san": "Bg6",
+          "note": "The bishop stays on the h7–b1 diagonal, where it remains active."
+        },
+        {
+          "san": "Nge2",
+          "note": "The knight heads to f4 to attack the g6-bishop, and avoids blocking the f-pawn."
+        },
+        {
+          "san": "c5",
+          "note": "The right answer to a flank attack is a counter-attack in the centre. ...c5 hits d4 before White's kingside pawns roll further."
+        },
+        {
+          "san": "h4",
+          "note": "White threatens h5 to trap the bishop on g6."
+        },
+        {
+          "san": "h5",
+          "note": "Essential. It stops h5 for good and fixes White's kingside pawns; the g4-pawn can become a target."
+        },
+        {
+          "san": "Nf4",
+          "note": "The knight attacks the bishop and eyes h5 and e6."
+        },
+        {
+          "san": "Bh7",
+          "note": "The bishop retreats but stays on its diagonal, where it can later go to b1 or e4."
+        },
+        {
+          "san": "Nxh5",
+          "note": "White wins back the h5-pawn, but the knight on h5 is offside."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black opens the c-file and wins a central pawn for the moment, while White's h5-knight is far away from the action."
+        },
+        {
+          "san": "Nb5",
+          "note": "The knight jumps to b5 to recapture on d4 and to eye d6 and c7."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and defends the extra pawn on d4. The c7-square is covered by the queen and d6 by the f8-bishop, so the b5-knight's jumps are not dangerous."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White regains the pawn."
+        },
+        {
+          "san": "Nxd4",
+          "note": "Black trades knights to reduce White's attacking potential."
+        },
+        {
+          "san": "Qxd4",
+          "note": "White recaptures with the queen, which is centralised but can be harassed."
+        },
+        {
+          "san": "Ne7",
+          "note": "The knight heads for c6 or f5 with tempo on the queen, and Black prepares to castle or use the open c-file."
+        }
+      ],
+      "middlegame": {
+        "overview": "An open, tactical position. White has gained kingside space but has loose pawns (g4, e5) and a knight stranded on h5. Black has quick development, the open c-file and a strong bishop on h7.",
+        "plans": [
+          "Develop fast: ...Nc6 or ...Nf5 with tempo on the queen, ...Qb6 or ...Qa5+, and ...Rc8 on the open file.",
+          "Target the e5 and g4 pawns; White's position is easier to attack than it looks.",
+          "Your king may be safest on the queenside (...Qc7, ...O-O-O) or simply in the centre for a while, since the kingside is opened up.",
+          "The h7-bishop eyes c2 and b1. Combine it with pressure down the c-file."
+        ],
+        "opponentPlans": [
+          "Bring the h5-knight back into play via f4 or g3.",
+          "Use the extra kingside space for an attack with Be3, Qd2 and O-O-O.",
+          "Push f4–f5 to break open the e6 pawn."
+        ],
+        "pitfalls": [
+          "Never allow h4–h5 trapping the bishop on g6: answer h4 with ...h5.",
+          "Do not castle kingside into White's advanced pawns.",
+          "Keep an eye on Nd6+ and Nc7+ tricks while a White knight sits on b5. Keep the f8-bishop covering d6 and the queen covering c7 until the knight is gone."
+        ]
+      }
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy Variation",
+      "summary": "White supports e4 with the f-pawn to keep a big centre. Black responds with ...e6 and ...Bb4, pinning the knight, then trades in the centre and hits d4 with ...c5.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c6",
+          "note": "Prepares ...d5."
+        },
+        {
+          "san": "d4",
+          "note": "Two-pawn centre."
+        },
+        {
+          "san": "d5",
+          "note": "Black challenges e4."
+        },
+        {
+          "san": "f3",
+          "note": "The Fantasy. White defends e4 with a pawn, keeping a strong centre, but weakens the kingside (e3, g3 and the g1–a7 diagonal)."
+        },
+        {
+          "san": "e6",
+          "note": "Black plans ...Bb4 and ...c5. The c8-bishop stays home for now, because ...Bf5 doesn't work with the pawn on f3."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops and supports e4."
+        },
+        {
+          "san": "Bb4",
+          "note": "Pin the knight to increase pressure on e4. This is the most direct way to punish f3."
+        },
+        {
+          "san": "Bd2",
+          "note": "White unpins and prepares to win back control of the centre."
+        },
+        {
+          "san": "dxe4",
+          "note": "Black releases the tension. White must recapture with the f-pawn, opening the f-file but leaving the e4-pawn without a pawn defender."
+        },
+        {
+          "san": "fxe4",
+          "note": "White recaptures, keeping a strong-looking centre with e4 and d4."
+        },
+        {
+          "san": "c5",
+          "note": "The key break: Black attacks d4 to undermine White's centre."
+        },
+        {
+          "san": "a3",
+          "note": "White asks the bishop to decide."
+        },
+        {
+          "san": "Bxc3",
+          "note": "Black gives up the bishop pair to remove the c3-knight, one of the main defenders of e4, and to gain time for ...cxd4."
+        },
+        {
+          "san": "Bxc3",
+          "note": "White recaptures with the bishop, which also defends d4. For now the d4-pawn blocks its diagonal."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black opens the c-file and isolates White's e-pawn."
+        },
+        {
+          "san": "Bxd4",
+          "note": "White recaptures, centralising the bishop."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops with an attack on e4 and prepares to castle. Black has a lead in development and targets e4."
+        }
+      ],
+      "middlegame": {
+        "overview": "White has the bishop pair and an open f-file but an isolated, weak e4-pawn and a draughty king. Black has quick development and clear targets.",
+        "plans": [
+          "Pile up on e4: ...Nf6, ...Nc6, ...Qa5+ or ...Qc7, ...Rd8.",
+          "Castle quickly and use the open d-file: ...Qxd4 can force a queen trade, and later ...Nc6 or a rook on d8 pressure the d4-bishop.",
+          "Trade White's dark-squared bishop if possible, since it is White's best piece.",
+          "In the endgame, the isolated e4-pawn is a long-term weakness."
+        ],
+        "opponentPlans": [
+          "Use the open f-file and the bishop pair for a kingside attack.",
+          "Push e5 to gain space and chase the f6-knight.",
+          "Castle queenside and attack."
+        ],
+        "pitfalls": [
+          "Watch the long diagonal: White's bishop on d4 hits g7.",
+          "Do not allow e5 to kick the knight to a bad square; keep d5 available.",
+          "Be careful of tactics on the f-file against f7 after Black castles."
+        ]
+      }
+    }
+  ]
+}

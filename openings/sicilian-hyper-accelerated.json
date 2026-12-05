@@ -1,0 +1,429 @@
+{
+  "id": "sicilian-hyper-accelerated",
+  "name": "Sicilian Defence: Hyper-Accelerated Dragon",
+  "eco": "B27",
+  "side": "black",
+  "summary": "1.e4 c5 2.Nf3 g6. Black fianchettoes before committing the d-pawn or knights. Compared with the normal Dragon, Black often gets ...d5 in one move and avoids the Yugoslav Attack, but White can try the Maróczy Bind with c4 or recapture on d4 with the queen.",
+  "lines": [
+    {
+      "id": "alapin",
+      "name": "Alapin Variation",
+      "summary": "White plays c3 and d4 for a pawn centre. Black takes, then strikes with ...d5 and gets a French-like structure with an active g7-bishop.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian: Black fights for d4 from the side."
+        },
+        {
+          "san": "Nf3",
+          "note": "White prepares d4."
+        },
+        {
+          "san": "g6",
+          "note": "The Hyper-Accelerated Dragon: Black fianchettoes at once, without ...d6 or ...Nc6. If White opens the centre, Black can later play ...d5 in one move instead of two."
+        },
+        {
+          "san": "c3",
+          "note": "White prepares d4 so that cxd4 can be met by cxd4."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop pressures d4."
+        },
+        {
+          "san": "d4",
+          "note": "White builds the centre."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black trades."
+        },
+        {
+          "san": "cxd4",
+          "note": "White recaptures with a pawn."
+        },
+        {
+          "san": "d5",
+          "note": "Black strikes at once, the point of not playing ...d6 earlier."
+        },
+        {
+          "san": "e5",
+          "note": "White gains space and closes the centre."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and pressures d4."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops and puts pressure on the d5-pawn."
+        },
+        {
+          "san": "Bg4",
+          "note": "Black pins the knight, adding pressure on d4."
+        },
+        {
+          "san": "Be2",
+          "note": "White unpins."
+        },
+        {
+          "san": "e6",
+          "note": "Black builds a French-like chain and frees e7 for the knight."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "Nge7",
+          "note": "The knight heads to f5 to hit d4."
+        },
+        {
+          "san": "Be3",
+          "note": "White defends d4."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "A French Advance-like structure where Black's dark-squared bishop is active on g7 and the light-squared bishop is outside the chain.",
+        "plans": [
+          "Pressure d4 with ...Nf5, ...Qb6 and ...Bxf3.",
+          "Break with ...f6 to attack e5.",
+          "Use the c-file."
+        ],
+        "opponentPlans": [
+          "Kingside space with h3 and g4.",
+          "Use e5 and the f-file."
+        ],
+        "pitfalls": [
+          "Don't trade the g7-bishop cheaply.",
+          "Watch g4 kicking your f5-knight."
+        ]
+      }
+    },
+    {
+      "id": "queen-recapture",
+      "name": "Queen Recapture Line",
+      "summary": "Without ...Nc6 played, White can take back on d4 with the queen. Black develops with tempo on the queen and gets active play.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian: Black fights for d4 from the side."
+        },
+        {
+          "san": "Nf3",
+          "note": "White prepares d4."
+        },
+        {
+          "san": "g6",
+          "note": "The Hyper-Accelerated Dragon: Black fianchettoes at once, without ...d6 or ...Nc6. If White opens the centre, Black can later play ...d5 in one move instead of two."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes."
+        },
+        {
+          "san": "Qxd4",
+          "note": "White recaptures with the queen and attacks the rook on h8 along the long diagonal."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black blocks the diagonal and develops."
+        },
+        {
+          "san": "e5",
+          "note": "White kicks the knight."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops with tempo on the queen."
+        },
+        {
+          "san": "Qa4",
+          "note": "The queen steps away from the knight while keeping an eye on c6."
+        },
+        {
+          "san": "Nd5",
+          "note": "The knight takes a central post."
+        },
+        {
+          "san": "Qe4",
+          "note": "The queen attacks the d5-knight."
+        },
+        {
+          "san": "Ndb4",
+          "note": "The knight threatens ...Nxc2+, forking king and rook."
+        },
+        {
+          "san": "Bb5",
+          "note": "White develops with an attack on the c6-knight and gets ready to castle."
+        },
+        {
+          "san": "Qa5",
+          "note": "Black adds pressure on b5 and supports the b4-knight."
+        }
+      ],
+      "middlegame": {
+        "overview": "Black has very active pieces and threats on c2; White has the e5 space pawn and must finish development.",
+        "plans": [
+          "Keep up pressure with ...Nxc2+ threats, ...a6 and ...d5.",
+          "Develop with ...Bg7 and ...O-O.",
+          "Attack e5 with ...d6."
+        ],
+        "opponentPlans": [
+          "Develop quickly with Nc3, O-O and Bd2.",
+          "Use the e5-pawn for space."
+        ],
+        "pitfalls": [
+          "Don't leave the b4-knight hanging.",
+          "Watch Bxc6 tricks."
+        ]
+      }
+    },
+    {
+      "id": "maroczy",
+      "name": "Maróczy Bind",
+      "summary": "White plays c4 to clamp d5. Black uses the famous ...Ng4 trick (the Gurgenidze line) to trade pieces and get a comfortable game.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian: Black fights for d4 from the side."
+        },
+        {
+          "san": "Nf3",
+          "note": "White prepares d4."
+        },
+        {
+          "san": "g6",
+          "note": "The Hyper-Accelerated Dragon: Black fianchettoes at once, without ...d6 or ...Nc6. If White opens the centre, Black can later play ...d5 in one move instead of two."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White recaptures with the knight."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and challenges the d4-knight. Black hasn't played ...d6, so ...d5 in one move is a key idea."
+        },
+        {
+          "san": "c4",
+          "note": "The Maróczy Bind: White controls d5 and stops ...d5 for good."
+        },
+        {
+          "san": "Bg7",
+          "note": "The bishop pressures d4."
+        },
+        {
+          "san": "Be3",
+          "note": "White defends d4."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops."
+        },
+        {
+          "san": "Ng4",
+          "note": "The trick: the knight attacks the e3-bishop, a key defender of d4."
+        },
+        {
+          "san": "Qxg4",
+          "note": "White takes the knight."
+        },
+        {
+          "san": "Nxd4",
+          "note": "Black wins the piece back, because the d4-knight was only defended by the bishop. Now ...Nc2+ is a threat."
+        },
+        {
+          "san": "Qd1",
+          "note": "The queen comes back to cover c2."
+        },
+        {
+          "san": "Ne6",
+          "note": "The knight retreats to a solid square. Black has the bishop pair and an easier game."
+        },
+        {
+          "san": "Rc1",
+          "note": "The rook defends the c3-knight in advance against ...Qa5 pins and ...Bxc3 ideas."
+        },
+        {
+          "san": "Qa5",
+          "note": "The queen pins the c3-knight and eyes a2."
+        },
+        {
+          "san": "Qd2",
+          "note": "White unpins."
+        },
+        {
+          "san": "d6",
+          "note": "Black controls e5 and frees the c8-bishop."
+        },
+        {
+          "san": "Be2",
+          "note": "White develops."
+        },
+        {
+          "san": "Bd7",
+          "note": "Black develops."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        }
+      ],
+      "middlegame": {
+        "overview": "A Maróczy structure with fewer pieces. Black has the bishop pair and a solid position; White has space.",
+        "plans": [
+          "Play ...Bc6 and ...a6–b5 against c4.",
+          "Use the long diagonal with the g7-bishop.",
+          "Keep pieces on d4 and c5."
+        ],
+        "opponentPlans": [
+          "Gain more space with f4 and f5.",
+          "Use the d5-square with Nd5."
+        ],
+        "pitfalls": [
+          "Don't allow Nd5 hitting your queen and e7.",
+          "Watch f4–f5 squeezing the e6-knight."
+        ]
+      }
+    },
+    {
+      "id": "modern",
+      "name": "Modern Variation",
+      "summary": "White develops with Nc3, Be3 and Bc4. Black plays ...Qa5, castles and gets a sound Dragon-type game.",
+      "moves": [
+        {
+          "san": "e4",
+          "note": "White takes the centre."
+        },
+        {
+          "san": "c5",
+          "note": "The Sicilian: Black fights for d4 from the side."
+        },
+        {
+          "san": "Nf3",
+          "note": "White prepares d4."
+        },
+        {
+          "san": "g6",
+          "note": "The Hyper-Accelerated Dragon: Black fianchettoes at once, without ...d6 or ...Nc6. If White opens the centre, Black can later play ...d5 in one move instead of two."
+        },
+        {
+          "san": "d4",
+          "note": "The Open Sicilian: White opens the centre."
+        },
+        {
+          "san": "cxd4",
+          "note": "Black takes."
+        },
+        {
+          "san": "Nxd4",
+          "note": "White recaptures with the knight."
+        },
+        {
+          "san": "Nc6",
+          "note": "Black develops and challenges the d4-knight. Black hasn't played ...d6, so ...d5 in one move is a key idea."
+        },
+        {
+          "san": "Nc3",
+          "note": "White develops."
+        },
+        {
+          "san": "Bg7",
+          "note": "The Dragon bishop."
+        },
+        {
+          "san": "Be3",
+          "note": "White defends d4."
+        },
+        {
+          "san": "Nf6",
+          "note": "Black develops."
+        },
+        {
+          "san": "Bc4",
+          "note": "The bishop stops ...d5 and eyes f7."
+        },
+        {
+          "san": "Qa5",
+          "note": "The queen pins the c3-knight and gets ready for ...Nxe4 tricks."
+        },
+        {
+          "san": "O-O",
+          "note": "White castles."
+        },
+        {
+          "san": "O-O",
+          "note": "Black castles."
+        },
+        {
+          "san": "Bb3",
+          "note": "The bishop steps away from tactics on c4."
+        },
+        {
+          "san": "d6",
+          "note": "Black controls e5 and frees the c8-bishop."
+        },
+        {
+          "san": "h3",
+          "note": "White stops ...Ng4."
+        },
+        {
+          "san": "Bd7",
+          "note": "Black develops."
+        }
+      ],
+      "middlegame": {
+        "overview": "A Dragon-type position without the Yugoslav race. Black is solid with active queenside play.",
+        "plans": [
+          "Play ...Rac8, ...Nxd4 and ...Bc6.",
+          "Use the c-file against c3.",
+          "Prepare ...b5 or ...d5."
+        ],
+        "opponentPlans": [
+          "f4 and f5 to attack.",
+          "Nd5 to trade."
+        ],
+        "pitfalls": [
+          "Watch Nd5 hitting the a5-queen.",
+          "Don't leave the queen exposed to Nb3."
+        ]
+      }
+    }
+  ]
+}
