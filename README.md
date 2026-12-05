@@ -32,6 +32,8 @@
 
 ## ♟️ Openings
 
+🆕 **New openings are added regularly.**
+
 Lines are listed with the most played first. Open a section to see them.
 
 ### ⚪ Playing White
